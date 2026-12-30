@@ -1,4 +1,4 @@
-name = "muse"
+name = "muse-invite-pool-2"
 main = "src/worker.js"
 compatibility_date = "2026-12-01"
 
@@ -10,4 +10,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "muse-invite-pool"
-database_id = "42fed11b-9f4e-4fb3-94aa-47c8f74102b0"
+database_id = "d08fe3f1-1e32-4c53-85a1-716be7472320"
